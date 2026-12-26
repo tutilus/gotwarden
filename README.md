@@ -1,12 +1,23 @@
 # gotwarden
 
+> [!WARNING]
+> **Prototype: do not use it with real passwords.**
+>
+> Gotwarden is a learning project written in 2020 to explore the Bitwarden API in Go.
+> It is not maintained as a usable server and has known security issues, including
+> unauthenticated admin routes, missing ownership checks and a public default JWT secret.
+> It targets the 2020 API and is not expected to work with current Bitwarden clients.
+>
+> For a self-hosted server, use [Vaultwarden](https://github.com/dani-garcia/vaultwarden)
+> or the [official Bitwarden server](https://github.com/bitwarden/server).
+
 Gotwarden is an unofficial Bitwarden minimalist API server written in Go based on the awesome work made by [jcs](https://github.com/jcs) on this project [rubywarden](https://github.com/jcs/rubywarden).
 
 It provides a private backend for the open-source password management solutions [Bitwarden](https://github.com/bitwarden).
 
 ## Getting Started
 
-These instructions will get you a copy of the project up and running on your local machine for development and testing purposes. See deployment for notes on how to deploy the project on a live system.
+These instructions will get you a copy of the project up and running on your local machine for development and testing purposes.
 
 ### Prerequisites
 
@@ -39,7 +50,7 @@ make build
 make run-debug
 ```
 
-At the first running a new database is created in `fixtures/test.db` except `DB_PATH` variable is set.
+At the first running a new database is created in `fixtures/test.db` except `DB_FILEPATH` variable is set.
 
 ## Running the tests
 
@@ -49,7 +60,7 @@ No test set up but it would be provided soon.
 make test
 ```
 
-## Deployment
+## Running locally
 
 ### Local
 
